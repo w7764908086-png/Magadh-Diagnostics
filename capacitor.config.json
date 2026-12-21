@@ -1,0 +1,6 @@
+{
+  "appId": "in.magadhdiagnostics.app",
+  "appName": "Magadh Diagnostics",
+  "webDir": "dist",
+  "server": { "androidScheme": "https" }
+}
