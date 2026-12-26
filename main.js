@@ -1,5 +1,5 @@
-import { supabase, supabaseConfigured } from './supabase/client.js';
-import { onAuthStateChange, getSession, getCurrentAppRole } from './supabase/auth.js';
+import { supabase, supabaseConfigured } from './client.js';
+import { onAuthStateChange, getSession, getCurrentAppRole } from './auth.js';
 
 // Keep the supplied V3.3 UI intact. This bootstrap adds no visual redesign.
 // Database CRUD is deliberately gated until columns, FKs and RLS policies are verified.
