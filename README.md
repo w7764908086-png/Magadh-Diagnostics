@@ -30,3 +30,4 @@ The HTML still contains prototype/demo behaviour and a client-side role selector
 
 ## Next required input
 Share all result sets from `docs/00_read_only_schema_audit.sql`: columns, constraints/FKs, RLS status, policies, triggers, public functions, and Storage buckets. Then exact schema mappings and secure CRUD can be implemented without changing existing data structures blindly.
+Deployment update
